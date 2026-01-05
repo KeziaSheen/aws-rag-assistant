@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual envs
+.venv/
+venv/
+ENV/
+env/
+venv.*
+ENV/
+
+# ChromaDB (large, local only)
+chroma_db/
+chroma/
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.Jupyter*
+
+# Evaluation data (regenerate)
+evaluation/
+*.csv
+*.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
